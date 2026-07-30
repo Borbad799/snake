@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Snake Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-card">
+        <div class="header">
+            <h1>NEON SNAKE <span>PRO</span></h1>
+            <div class="stats-bar">
+                <div class="stat-box">Хол: <span id="score">0</span></div>
+                <div class="stat-box">Сатҳ: <span id="level">1</span></div>
+                <div class="stat-box">Рекорд: <span id="high-score">0</span></div>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+            <div id="overlay" class="overlay active">
+                <h2 id="overlayTitle">Тайёрӣ?</h2>
+                <p id="overlayDesc">Барои оғоз тугмаро зер кунед</p>
+                <button id="mainBtn" onclick="togglePlay()">🚀 Оғоз</button>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <p>🎮 Идоракунӣ: <b>W A S D</b> ё <b>Тирчаҳо</b> | ⏸️ Пауза: <b>Space / P</b></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
